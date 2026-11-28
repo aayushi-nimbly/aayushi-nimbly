@@ -32,6 +32,7 @@ Change one letter at a time to reach the target word. Play solo or with a friend
   <img src="https://skillicons.dev/icons?i=django" height="48" alt="Django">
   <img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB">
   <img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=redis" height="48" alt="Redis">
   <img src="https://skillicons.dev/icons?i=firebase" height="48" alt="Firebase">
   <img src="https://skillicons.dev/icons?i=react" height="48" alt="React">
   <img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="Next.js">
