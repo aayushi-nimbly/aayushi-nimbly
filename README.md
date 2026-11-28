@@ -39,6 +39,6 @@ Change one letter at a time to reach the target word. Play solo or with a friend
   <img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS">
   <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker">
   <img src="https://skillicons.dev/icons?i=githubactions" height="48" alt="GitHub Actions">
-  <img src="icons/claude.svg" height="48" alt="Claude">
-  <img src="icons/codex.svg" height="48" alt="Codex">
+  <img src="https://raw.githubusercontent.com/aayushi-nimbly/aayushi-nimbly/main/icons/claude.svg" height="48" alt="Claude">
+  <img src="https://raw.githubusercontent.com/aayushi-nimbly/aayushi-nimbly/main/icons/codex.svg" height="48" alt="Codex">
 </p>
