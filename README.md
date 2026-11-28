@@ -24,22 +24,22 @@ Change one letter at a time to reach the target word. Play solo or with a friend
 ### Tools I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts" height="48" alt="TypeScript">
-  <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript">
-  <img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js">
-  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python">
-  <img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI">
-  <img src="https://skillicons.dev/icons?i=django" height="48" alt="Django">
-  <img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB">
-  <img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL">
-  <img src="https://skillicons.dev/icons?i=redis" height="48" alt="Redis">
-  <img src="https://skillicons.dev/icons?i=firebase" height="48" alt="Firebase">
-  <img src="https://skillicons.dev/icons?i=react" height="48" alt="React">
-  <img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="Next.js">
-  <img src="https://skillicons.dev/icons?i=gcp" height="48" alt="Google Cloud">
-  <img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS">
-  <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker">
-  <img src="https://skillicons.dev/icons?i=githubactions" height="48" alt="GitHub Actions">
-  <img src="https://raw.githubusercontent.com/aayushi-nimbly/aayushi-nimbly/main/icons/claude.svg" height="48" alt="Claude">
-  <img src="https://raw.githubusercontent.com/aayushi-nimbly/aayushi-nimbly/main/icons/codex.svg" height="48" alt="Codex">
+  <picture><img src="https://skillicons.dev/icons?i=ts" height="48" alt="TypeScript" title="TypeScript"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" title="JavaScript"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js" title="Node.js"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" title="Python"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI" title="FastAPI"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=django" height="48" alt="Django" title="Django"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB" title="MongoDB"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" title="PostgreSQL"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=redis" height="48" alt="Redis" title="Redis"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=firebase" height="48" alt="Firebase" title="Firebase"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=react" height="48" alt="React" title="React"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=nextjs" height="48" alt="Next.js" title="Next.js"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=gcp" height="48" alt="Google Cloud" title="Google Cloud"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS" title="AWS"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker"></picture>
+  <picture><img src="https://skillicons.dev/icons?i=githubactions" height="48" alt="GitHub Actions" title="GitHub Actions"></picture>
+  <picture><img src="https://raw.githubusercontent.com/aayushi-nimbly/aayushi-nimbly/main/icons/claude.svg" height="48" alt="Claude" title="Claude"></picture>
+  <picture><img src="https://raw.githubusercontent.com/aayushi-nimbly/aayushi-nimbly/main/icons/codex.svg" height="48" alt="Codex" title="Codex"></picture>
 </p>
